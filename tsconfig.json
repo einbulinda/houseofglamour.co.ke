@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "paths": {
+      "@hog/types": ["./packages/types/src/index.ts"],
+      "@hog/types/*": ["./packages/types/src/*"],
+      "@hog/utils": ["./packages/utils/src/index.ts"],
+      "@hog/utils/*": ["./packages/utils/src/*"],
+      "@hog/config": ["./packages/config/src/index.ts"],
+      "@hog/config/*": ["./packages/config/src/*"],
+      "@hog/validators": ["./packages/validators/src/index.ts"],
+      "@hog/validators/*": ["./packages/validators/src/*"]
+    }
+  }
+}
